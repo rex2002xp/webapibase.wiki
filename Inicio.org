@@ -1,0 +1,7 @@
+Proyecto: **WebApi Base**
+
+Autor: **Victor Hugo Cornejo Calderon <rex2002xp@gmail.com>**
+
+Descripcion: *Proyecto que presentan lo minimo necesario para la implementacion de un servicio api con Asp.net Api C#.*
+
+
